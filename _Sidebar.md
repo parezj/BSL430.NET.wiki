@@ -6,4 +6,4 @@
   + FirmwareTools
     + [Library](BSL430.NET.FirmwareTools.Library)
   + [Releases](https://github.com/parezj/BSL430.NET/releases)
-    + [1.3.2](https://github.com/parezj/BSL430.NET/releases/tag/1.3.2)
+    + [1.3.2](https://github.com/parezj/BSL430.NET/releases/tag/v1.3.2)
