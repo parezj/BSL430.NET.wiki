@@ -10,6 +10,5 @@
 ### BSL430.NET.FirmwareTools
 
 - [[Library|BSL430.NET.FirmwareTools.Library]] - ready to use code samples
+- Console/GUI App - integrated into BSL430.NET Apps
 - [Releases](https://github.com/parezj/BSL430.NET/releases)
-
-`Firmware Tools - Console App & GUI App are integrated into BSL430.NET Apps`
